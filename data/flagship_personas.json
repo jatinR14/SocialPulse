@@ -1,0 +1,648 @@
+{
+  "influencers": [
+    {
+      "id": "inf_001",
+      "name": "Maya Chen",
+      "handle": "@mayaeats",
+      "platform": "Instagram",
+      "niche": "Food & Cooking",
+      "bio": "Home cook sharing weeknight recipes that actually work. No fancy plating, just good food.",
+      "followers_count": 42000,
+      "following_count": 850,
+      "posts_count": 320,
+      "account_age_years": 4,
+      "expected_profile_type": "authentic",
+      "posts": [
+        {
+          "post_id": "inf_001_p1",
+          "caption": "Made this ginger garlic noodle stir fry in 15 minutes flat. Recipe in bio, swap the noodles for zucchini if you're low carb.",
+          "posted_at": "2026-06-02",
+          "likes": 1840,
+          "comments": [
+            {
+              "comment_id": "c1",
+              "username": "priya_cooks",
+              "text": "Made this last night, my husband asked for seconds lol. Adding more chili next time though"
+            },
+            {
+              "comment_id": "c2",
+              "username": "notarealchef22",
+              "text": "does this work with rice noodles or only the wheat ones?"
+            },
+            {
+              "comment_id": "c3",
+              "username": "danreviews",
+              "text": "your recipes never let me down honestly, saved this one"
+            },
+            {
+              "comment_id": "c4",
+              "username": "veggielife_amy",
+              "text": "can you do a fully vegan version of this? looks amazing"
+            },
+            {
+              "comment_id": "c5",
+              "username": "kevin.tran",
+              "text": "the 15 min claim is a lie for me it took 25 but still good lol"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_001_p2",
+          "caption": "Sunday meal prep: 5 lunches, under $20 total. Breaking down the cost per container in the next slide.",
+          "posted_at": "2026-06-09",
+          "likes": 2210,
+          "comments": [
+            {
+              "comment_id": "c6",
+              "username": "budget_bites",
+              "text": "this is exactly the content I need, groceries are so expensive rn"
+            },
+            {
+              "comment_id": "c7",
+              "username": "priya_cooks",
+              "text": "back again lol, how do you keep the rice from drying out by day 4?"
+            },
+            {
+              "comment_id": "c8",
+              "username": "mfitz",
+              "text": "under 20 bucks for 5 lunches in this economy?? tell me your secrets"
+            },
+            {
+              "comment_id": "c9",
+              "username": "grace.b",
+              "text": "tried the chicken version, seasoning was a little bland for my taste but easy fix"
+            },
+            {
+              "comment_id": "c10",
+              "username": "onlyveggies_j",
+              "text": "would love a no-meat breakdown of this too"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_001_p3",
+          "caption": "Failed this dish twice before getting it right. Showing the ugly first attempt because recipes online make it look too easy.",
+          "posted_at": "2026-06-15",
+          "likes": 3400,
+          "comments": [
+            {
+              "comment_id": "c11",
+              "username": "danreviews",
+              "text": "this is why I follow you, nobody else shows the fails"
+            },
+            {
+              "comment_id": "c12",
+              "username": "im_just_here_4_food",
+              "text": "honestly refreshing to see, most food accounts are so fake"
+            },
+            {
+              "comment_id": "c13",
+              "username": "kevin.tran",
+              "text": "attempt 1 looks like something I'd make lmao"
+            },
+            {
+              "comment_id": "c14",
+              "username": "sarah_okonkwo",
+              "text": "what went wrong the first two times? curious for next time I mess up"
+            },
+            {
+              "comment_id": "c15",
+              "username": "priya_cooks",
+              "text": "third time's the charm, looks so good now"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inf_002",
+      "name": "TechWithRaj",
+      "handle": "@techwithraj",
+      "platform": "Instagram",
+      "niche": "Technology & Gadgets",
+      "bio": "Honest gadget reviews. I buy what I test, no sponsored fluff.",
+      "followers_count": 180000,
+      "following_count": 412,
+      "posts_count": 540,
+      "account_age_years": 6,
+      "expected_profile_type": "authentic",
+      "posts": [
+        {
+          "post_id": "inf_002_p1",
+          "caption": "The new budget earbuds everyone's hyping up. Tested for 2 weeks. Verdict: good, not great, here's why.",
+          "posted_at": "2026-05-20",
+          "likes": 8900,
+          "comments": [
+            {
+              "comment_id": "c16",
+              "username": "audiophile_dan",
+              "text": "finally someone who doesn't just praise everything for free units"
+            },
+            {
+              "comment_id": "c17",
+              "username": "budget_tech_guy",
+              "text": "how's the mic quality for calls though, that's my main use case"
+            },
+            {
+              "comment_id": "c18",
+              "username": "rhea.k",
+              "text": "disagree honestly, mine sound way better than you're describing"
+            },
+            {
+              "comment_id": "c19",
+              "username": "techwithraj_fan1",
+              "text": "your reviews saved me so much money over the years"
+            },
+            {
+              "comment_id": "c20",
+              "username": "notabot_promise",
+              "text": "battery life claims never match real world use, glad you tested it properly"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_002_p2",
+          "caption": "Returned this flagship phone after a week. Camera is incredible, everything else feels like a downgrade from last year.",
+          "posted_at": "2026-05-28",
+          "likes": 12400,
+          "comments": [
+            {
+              "comment_id": "c21",
+              "username": "phonecollector99",
+              "text": "this take is so unpopular but I 100% agree, battery drain is real"
+            },
+            {
+              "comment_id": "c22",
+              "username": "rhea.k",
+              "text": "strongly disagree, been using it a month with zero issues"
+            },
+            {
+              "comment_id": "c23",
+              "username": "audiophile_dan",
+              "text": "what did you switch back to?"
+            },
+            {
+              "comment_id": "c24",
+              "username": "meh_username_here",
+              "text": "companies need to stop charging flagship prices for sidegrades"
+            },
+            {
+              "comment_id": "c25",
+              "username": "techwithraj_fan1",
+              "text": "appreciate you actually returning it instead of just complaining and keeping it lol"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_002_p3",
+          "caption": "Unpopular opinion: most laptop 'benchmarks' online are useless for real daily use. Here's what actually matters.",
+          "posted_at": "2026-06-04",
+          "likes": 15100,
+          "comments": [
+            {
+              "comment_id": "c26",
+              "username": "csstudent_leo",
+              "text": "as someone in CS this is so true, benchmarks don't show thermal throttling under real load"
+            },
+            {
+              "comment_id": "c27",
+              "username": "budget_tech_guy",
+              "text": "what would you actually recommend testing instead?"
+            },
+            {
+              "comment_id": "c28",
+              "username": "hardware_hana",
+              "text": "some of us actually need those synthetic benchmarks for comparison though"
+            },
+            {
+              "comment_id": "c29",
+              "username": "phonecollector99",
+              "text": "your videos are the reason i stopped trusting spec sheets alone"
+            },
+            {
+              "comment_id": "c30",
+              "username": "just_here_lurking",
+              "text": "can you do a video specifically on this topic? would watch immediately"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inf_003",
+      "name": "GlowUpWithZara",
+      "handle": "@glowupwithzara",
+      "platform": "Instagram",
+      "niche": "Beauty & Skincare",
+      "bio": "Skincare that actually works ✨ Link in bio for my routine",
+      "followers_count": 950000,
+      "following_count": 12,
+      "posts_count": 68,
+      "account_age_years": 1,
+      "expected_profile_type": "suspicious",
+      "posts": [
+        {
+          "post_id": "inf_003_p1",
+          "caption": "This serum changed my skin in 3 days!! Link in bio!!",
+          "posted_at": "2026-06-01",
+          "likes": 890,
+          "comments": [
+            {
+              "comment_id": "c31",
+              "username": "user38271",
+              "text": "Amazing!! 😍😍😍"
+            },
+            {
+              "comment_id": "c32",
+              "username": "beauty_lover2024",
+              "text": "Love this!! 🔥🔥🔥"
+            },
+            {
+              "comment_id": "c33",
+              "username": "glowgirl991",
+              "text": "Amazing!! 😍😍😍"
+            },
+            {
+              "comment_id": "c34",
+              "username": "user48822",
+              "text": "So pretty!! 💕💕"
+            },
+            {
+              "comment_id": "c35",
+              "username": "skincarefan77",
+              "text": "Love this!! 🔥🔥🔥"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_003_p2",
+          "caption": "Get this glow before summer! Use code ZARA20 now!!",
+          "posted_at": "2026-06-05",
+          "likes": 720,
+          "comments": [
+            {
+              "comment_id": "c36",
+              "username": "user91038",
+              "text": "Amazing!! 😍😍😍"
+            },
+            {
+              "comment_id": "c37",
+              "username": "user22910",
+              "text": "So pretty!! 💕💕"
+            },
+            {
+              "comment_id": "c38",
+              "username": "glowgirl991",
+              "text": "Love this!! 🔥🔥🔥"
+            },
+            {
+              "comment_id": "c39",
+              "username": "beauty_lover2024",
+              "text": "Amazing!! 😍😍😍"
+            },
+            {
+              "comment_id": "c40",
+              "username": "user10284",
+              "text": "🔥🔥🔥🔥🔥"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_003_p3",
+          "caption": "My entire skincare fridge tour! Save this post!",
+          "posted_at": "2026-06-11",
+          "likes": 1100,
+          "comments": [
+            {
+              "comment_id": "c41",
+              "username": "user38271",
+              "text": "So pretty!! 💕💕"
+            },
+            {
+              "comment_id": "c42",
+              "username": "user48822",
+              "text": "Amazing!! 😍😍😍"
+            },
+            {
+              "comment_id": "c43",
+              "username": "skincarefan77",
+              "text": "Love this!! 🔥🔥🔥"
+            },
+            {
+              "comment_id": "c44",
+              "username": "user91038",
+              "text": "🔥🔥🔥🔥🔥"
+            },
+            {
+              "comment_id": "c45",
+              "username": "realuser_maybe",
+              "text": "wait does this actually work or is this an ad, genuinely asking"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inf_004",
+      "name": "FitWithJordan",
+      "handle": "@fitwithjordan",
+      "platform": "Instagram",
+      "niche": "Fitness & Wellness",
+      "bio": "Strength training for people who hate the gym. Coach, not influencer.",
+      "followers_count": 65000,
+      "following_count": 1204,
+      "posts_count": 410,
+      "account_age_years": 3,
+      "expected_profile_type": "mixed",
+      "posts": [
+        {
+          "post_id": "inf_004_p1",
+          "caption": "3 exercises that replaced my entire leg day routine. Less time, same results.",
+          "posted_at": "2026-04-10",
+          "likes": 3100,
+          "comments": [
+            {
+              "comment_id": "c46",
+              "username": "gymrat_theo",
+              "text": "tried this yesterday, definitely felt it more than my old routine"
+            },
+            {
+              "comment_id": "c47",
+              "username": "newbie_lifter",
+              "text": "what weight should a beginner start with for these?"
+            },
+            {
+              "comment_id": "c48",
+              "username": "coach_reviews_stuff",
+              "text": "solid picks but form cues would help beginners a lot here"
+            },
+            {
+              "comment_id": "c49",
+              "username": "hannah.fit",
+              "text": "been doing this split for a month, loving it so far"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_004_p2",
+          "caption": "Progress isn't linear. Missed 2 weeks due to injury, here's how I'm easing back in.",
+          "posted_at": "2026-05-02",
+          "likes": 2600,
+          "comments": [
+            {
+              "comment_id": "c50",
+              "username": "hannah.fit",
+              "text": "needed to see this today honestly, been beating myself up over a missed week"
+            },
+            {
+              "comment_id": "c51",
+              "username": "gymrat_theo",
+              "text": "what was the injury? hope recovery's going smooth"
+            },
+            {
+              "comment_id": "c52",
+              "username": "skeptical_sam",
+              "text": "feels like engagement's been dropping on your posts lately, algorithm being weird for you too?"
+            },
+            {
+              "comment_id": "c53",
+              "username": "newbie_lifter",
+              "text": "this kind of honesty is rare in this niche, appreciate it"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_004_p3",
+          "caption": "Reminder: you don't need a 2 hour gym session to see results. 30 focused minutes beats 2 distracted hours.",
+          "posted_at": "2026-05-30",
+          "likes": 1900,
+          "comments": [
+            {
+              "comment_id": "c54",
+              "username": "coach_reviews_stuff",
+              "text": "agree but this gets repeated so much it's lost meaning at this point"
+            },
+            {
+              "comment_id": "c55",
+              "username": "newbie_lifter",
+              "text": "needed this reminder, been feeling guilty about short sessions"
+            },
+            {
+              "comment_id": "c56",
+              "username": "hannah.fit",
+              "text": "true but sometimes the 2 hours is also just enjoyable, no shame either way"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inf_005",
+      "name": "TheDailyTake",
+      "handle": "@thedailytake",
+      "platform": "Instagram",
+      "niche": "Commentary & Opinion",
+      "bio": "Unfiltered takes on culture, media, and internet nonsense.",
+      "followers_count": 220000,
+      "following_count": 630,
+      "posts_count": 890,
+      "account_age_years": 5,
+      "expected_profile_type": "mixed_negative_sentiment",
+      "posts": [
+        {
+          "post_id": "inf_005_p1",
+          "caption": "Hot take: most 'productivity' influencers are just selling you anxiety with extra steps.",
+          "posted_at": "2026-06-03",
+          "likes": 4200,
+          "comments": [
+            {
+              "comment_id": "c57",
+              "username": "annoyed_reader_44",
+              "text": "this is such a lazy generalization, some of us actually got real value from that advice"
+            },
+            {
+              "comment_id": "c58",
+              "username": "user_disagrees_lots",
+              "text": "you say something controversial every week for engagement, it's tiring at this point"
+            },
+            {
+              "comment_id": "c59",
+              "username": "supportive_sam",
+              "text": "no this is accurate, that whole niche has gotten predatory"
+            },
+            {
+              "comment_id": "c60",
+              "username": "critical_thinker_9",
+              "text": "painting an entire category with one brush isn't a hot take, it's just lazy"
+            },
+            {
+              "comment_id": "c61",
+              "username": "done_with_this_page",
+              "text": "unfollowing, every post is just bitter negativity lately"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_005_p2",
+          "caption": "Response to the backlash: I stand by what I said, and honestly the reaction proves my point.",
+          "posted_at": "2026-06-05",
+          "likes": 2800,
+          "comments": [
+            {
+              "comment_id": "c62",
+              "username": "annoyed_reader_44",
+              "text": "doubling down instead of actually engaging with criticism, classic"
+            },
+            {
+              "comment_id": "c63",
+              "username": "user_disagrees_lots",
+              "text": "this response is worse than the original post honestly"
+            },
+            {
+              "comment_id": "c64",
+              "username": "fed_up_follower",
+              "text": "the account has genuinely gotten worse the past few months"
+            },
+            {
+              "comment_id": "c65",
+              "username": "still_here_though",
+              "text": "disagree with the take but respect that you didn't just delete the post"
+            },
+            {
+              "comment_id": "c66",
+              "username": "critical_thinker_9",
+              "text": "this comment section is rough, might be time to reflect instead of defend"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_005_p3",
+          "caption": "Taking a short break from posting. Will be back with better, more thought-out content.",
+          "posted_at": "2026-06-08",
+          "likes": 5600,
+          "comments": [
+            {
+              "comment_id": "c67",
+              "username": "supportive_sam",
+              "text": "good call honestly, take your time"
+            },
+            {
+              "comment_id": "c68",
+              "username": "fed_up_follower",
+              "text": "probably the right move, hope the break actually changes something"
+            },
+            {
+              "comment_id": "c69",
+              "username": "done_with_this_page",
+              "text": "already unfollowed but wishing you well genuinely"
+            },
+            {
+              "comment_id": "c70",
+              "username": "loyal_since_2022",
+              "text": "people are way too harsh here, everyone's allowed an off week"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inf_006",
+      "name": "PixelPetals",
+      "handle": "@pixelpetals",
+      "platform": "Instagram",
+      "niche": "Digital Art & Illustration",
+      "bio": "Digital illustrator. Posting my process, not just finished pieces.",
+      "followers_count": 8500,
+      "following_count": 340,
+      "posts_count": 210,
+      "account_age_years": 2,
+      "expected_profile_type": "authentic_niche",
+      "posts": [
+        {
+          "post_id": "inf_006_p1",
+          "caption": "6 hour process breakdown of this piece, from rough sketch to final render. Swipe for the timelapse.",
+          "posted_at": "2026-05-15",
+          "likes": 1240,
+          "comments": [
+            {
+              "comment_id": "c71",
+              "username": "sketchbook_sam",
+              "text": "the linework in step 3 is so clean, what brush settings are you using?"
+            },
+            {
+              "comment_id": "c72",
+              "username": "art_student_mina",
+              "text": "this is genuinely inspiring, I've been stuck on my own piece for days"
+            },
+            {
+              "comment_id": "c73",
+              "username": "digitalpaint_fan",
+              "text": "the color shift between steps 4 and 5 is such a good lesson in lighting"
+            },
+            {
+              "comment_id": "c74",
+              "username": "just_doodling_here",
+              "text": "6 hours honestly seems fast for this level of detail"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_006_p2",
+          "caption": "Redrew a piece from a year ago to see how much I've improved. Old on left, new on right.",
+          "posted_at": "2026-05-25",
+          "likes": 1890,
+          "comments": [
+            {
+              "comment_id": "c75",
+              "username": "art_student_mina",
+              "text": "the improvement in anatomy alone is huge, so motivating to see"
+            },
+            {
+              "comment_id": "c76",
+              "username": "sketchbook_sam",
+              "text": "I need to do this exercise myself honestly, great idea"
+            },
+            {
+              "comment_id": "c77",
+              "username": "colorstudy_kai",
+              "text": "your color theory got so much stronger, love the new palette choices"
+            },
+            {
+              "comment_id": "c78",
+              "username": "just_doodling_here",
+              "text": "this kind of post is way more valuable than just posting finished art"
+            }
+          ]
+        },
+        {
+          "post_id": "inf_006_p3",
+          "caption": "Answering the most common question: no, I don't use AI tools for any part of this process. Full breakdown of my actual workflow.",
+          "posted_at": "2026-06-01",
+          "likes": 2600,
+          "comments": [
+            {
+              "comment_id": "c79",
+              "username": "digitalpaint_fan",
+              "text": "thank you for being transparent about this, means a lot in this climate"
+            },
+            {
+              "comment_id": "c80",
+              "username": "colorstudy_kai",
+              "text": "the workflow breakdown is so helpful, saving this for reference"
+            },
+            {
+              "comment_id": "c81",
+              "username": "skeptical_viewer_1",
+              "text": "honestly could still be touched up with AI at some stage, hard to fully verify"
+            },
+            {
+              "comment_id": "c82",
+              "username": "art_student_mina",
+              "text": "the process shots speak for themselves imo, this is clearly hand done"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
